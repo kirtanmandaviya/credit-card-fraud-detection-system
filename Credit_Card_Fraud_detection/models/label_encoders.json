@@ -1,0 +1,18 @@
+{
+  "TransactionType": {
+    "purchase": 0,
+    "refund": 1
+  },
+  "Location": {
+    "Chicago": 0,
+    "Dallas": 1,
+    "Houston": 2,
+    "Los Angeles": 3,
+    "New York": 4,
+    "Philadelphia": 5,
+    "Phoenix": 6,
+    "San Antonio": 7,
+    "San Diego": 8,
+    "San Jose": 9
+  }
+}

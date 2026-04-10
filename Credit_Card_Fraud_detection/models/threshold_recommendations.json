@@ -1,0 +1,26 @@
+{
+  "Logistic Regression": {
+    "optimal_threshold": 0.4667,
+    "f1_at_optimal": 0.667,
+    "prec_at_optimal": 0.5011,
+    "rec_at_optimal": 0.9971
+  },
+  "Random Forest": {
+    "optimal_threshold": 0.5324,
+    "f1_at_optimal": 0.8739,
+    "prec_at_optimal": 0.9297,
+    "rec_at_optimal": 0.8244
+  },
+  "XGBoost": {
+    "optimal_threshold": 0.329,
+    "f1_at_optimal": 0.9863,
+    "prec_at_optimal": 0.9987,
+    "rec_at_optimal": 0.9742
+  },
+  "KNN": {
+    "optimal_threshold": 0.8733,
+    "f1_at_optimal": 0.9816,
+    "prec_at_optimal": 0.9684,
+    "rec_at_optimal": 0.9953
+  }
+}

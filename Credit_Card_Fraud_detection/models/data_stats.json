@@ -1,0 +1,227 @@
+{
+  "generated_at": "2026-03-27T22:09:27.313893",
+  "total_records": 100000,
+  "fraud_records": 1000,
+  "legit_records": 99000,
+  "fraud_rate": 0.01,
+  "unique_merchants": 1000,
+  "unique_locations": 10,
+  "unique_tx_types": 2,
+  "date_range": {
+    "min": "2023-10-21",
+    "max": "2024-10-21"
+  },
+  "amount_stats": {
+    "overall": {
+      "mean": 2497.09,
+      "median": 2496.5,
+      "std": 1442.42,
+      "min": 1.05,
+      "max": 4999.77
+    },
+    "fraud": {
+      "mean": 2517.16,
+      "median": 2543.43,
+      "std": 1458.64
+    },
+    "legit": {
+      "mean": 2496.89,
+      "median": 2495.61,
+      "std": 1442.26
+    },
+    "hist_edges": [
+      1.05,
+      250.98600000000002,
+      500.922,
+      750.858,
+      1000.794,
+      1250.73,
+      1500.666,
+      1750.602,
+      2000.538,
+      2250.474,
+      2500.4100000000003,
+      2750.3460000000005,
+      3000.282,
+      3250.2180000000003,
+      3500.1540000000005,
+      3750.09,
+      4000.0260000000003,
+      4249.962,
+      4499.898,
+      4749.834000000001,
+      4999.77
+    ],
+    "hist_fraud": [
+      55,
+      46,
+      50,
+      38,
+      63,
+      55,
+      52,
+      38,
+      41,
+      51,
+      48,
+      55,
+      51,
+      45,
+      49,
+      45,
+      63,
+      54,
+      45,
+      56
+    ],
+    "hist_legit": [
+      4990,
+      4950,
+      4929,
+      5041,
+      4907,
+      4972,
+      4917,
+      4979,
+      4939,
+      4965,
+      4961,
+      4880,
+      4995,
+      5005,
+      4967,
+      4877,
+      4998,
+      4893,
+      4884,
+      4951
+    ]
+  },
+  "dow_fraud_rate": [
+    0.0105,
+    0.0091,
+    0.0106,
+    0.01,
+    0.0099,
+    0.0086,
+    0.0113
+  ],
+  "month_fraud_rate": [
+    0.0115,
+    0.0122,
+    0.0106,
+    0.0085,
+    0.0088,
+    0.0083,
+    0.0111,
+    0.0107,
+    0.0106,
+    0.0094,
+    0.0092,
+    0.0092
+  ],
+  "txtype_fraud_rate": {
+    "purchase": 0.0099,
+    "refund": 0.0101
+  },
+  "location_fraud": {
+    "Chicago": {
+      "fraud_rate": 0.0093,
+      "count": 10193
+    },
+    "San Diego": {
+      "fraud_rate": 0.0114,
+      "count": 10111
+    },
+    "Dallas": {
+      "fraud_rate": 0.0098,
+      "count": 10076
+    },
+    "San Antonio": {
+      "fraud_rate": 0.0098,
+      "count": 10062
+    },
+    "New York": {
+      "fraud_rate": 0.0116,
+      "count": 9993
+    },
+    "Houston": {
+      "fraud_rate": 0.0105,
+      "count": 9991
+    },
+    "Phoenix": {
+      "fraud_rate": 0.0099,
+      "count": 9960
+    },
+    "Los Angeles": {
+      "fraud_rate": 0.0096,
+      "count": 9936
+    },
+    "Philadelphia": {
+      "fraud_rate": 0.0091,
+      "count": 9873
+    },
+    "San Jose": {
+      "fraud_rate": 0.0089,
+      "count": 9805
+    }
+  },
+  "high_risk_merchants": {
+    "640": {
+      "fraud_rate": 0.0581,
+      "count": 86
+    },
+    "156": {
+      "fraud_rate": 0.0485,
+      "count": 103
+    },
+    "583": {
+      "fraud_rate": 0.0472,
+      "count": 106
+    },
+    "659": {
+      "fraud_rate": 0.0455,
+      "count": 88
+    },
+    "939": {
+      "fraud_rate": 0.044,
+      "count": 91
+    },
+    "436": {
+      "fraud_rate": 0.0417,
+      "count": 96
+    },
+    "568": {
+      "fraud_rate": 0.0412,
+      "count": 97
+    },
+    "968": {
+      "fraud_rate": 0.0411,
+      "count": 73
+    },
+    "401": {
+      "fraud_rate": 0.0408,
+      "count": 98
+    },
+    "989": {
+      "fraud_rate": 0.0404,
+      "count": 99
+    }
+  },
+  "tx_type_labels": [
+    "purchase",
+    "refund"
+  ],
+  "location_labels": [
+    "Chicago",
+    "Dallas",
+    "Houston",
+    "Los Angeles",
+    "New York",
+    "Philadelphia",
+    "Phoenix",
+    "San Antonio",
+    "San Diego",
+    "San Jose"
+  ]
+}
